@@ -1,5 +1,30 @@
 # Changelog
 
+## [0.8.6](https://github.com/m1sk9/chime/compare/chime-v0.8.5...chime-v0.8.6) (2026-12-19)
+
+
+### Miscellaneous
+
+* **deps:** update dependency @biomejs/biome to v2.6.10 ([#152](https://github.com/m1sk9/chime/issues/152)) ([4ae8820](https://github.com/m1sk9/chime/commit/4ae8820c6c300bfa1a6d39593582e24f546e78cc))
+* **deps:** update dependency @biomejs/biome to v2.6.11 ([#162](https://github.com/m1sk9/chime/issues/162)) ([d84a5b7](https://github.com/m1sk9/chime/commit/d84a5b725d1a380ca83c33f78bcbb749c201ab4f))
+* **deps:** update dependency @biomejs/biome to v2.6.9 ([#146](https://github.com/m1sk9/chime/issues/146)) ([f77319d](https://github.com/m1sk9/chime/commit/f77319d1e2344aeb621606ba0abcea347cb58d63))
+* **deps:** update dependency wrangler to v4.167.0 ([#144](https://github.com/m1sk9/chime/issues/144)) ([3e7141f](https://github.com/m1sk9/chime/commit/3e7141f52a5b2d71a824d28f6885afef53e572a2))
+* **deps:** update dependency wrangler to v4.168.0 ([#145](https://github.com/m1sk9/chime/issues/145)) ([6ff2df3](https://github.com/m1sk9/chime/commit/6ff2df32c2c5c515ee77b15a8b93ac295266edf5))
+* **deps:** update dependency wrangler to v4.169.0 ([#149](https://github.com/m1sk9/chime/issues/149)) ([268875e](https://github.com/m1sk9/chime/commit/268875e1c5127dc89853dafe9cd32dc313e0672d))
+* **deps:** update dependency wrangler to v4.169.1 ([#150](https://github.com/m1sk9/chime/issues/150)) ([9c96d9c](https://github.com/m1sk9/chime/commit/9c96d9cb47f6b141de2cda59e9c38eab4f24faae))
+* **deps:** update dependency wrangler to v4.170.0 ([#151](https://github.com/m1sk9/chime/issues/151)) ([ec30f85](https://github.com/m1sk9/chime/commit/ec30f850b88eb56a65507874d48851929659c721))
+* **deps:** update dependency wrangler to v4.171.0 ([#153](https://github.com/m1sk9/chime/issues/153)) ([758bec6](https://github.com/m1sk9/chime/commit/758bec60621da50b10cbf8a74968b8d708c45a57))
+* **deps:** update dependency wrangler to v4.171.1 ([#156](https://github.com/m1sk9/chime/issues/156)) ([94c22fc](https://github.com/m1sk9/chime/commit/94c22fce66ea897ed2d2d27a4eaa10ad8ad7edeb))
+* **deps:** update dependency wrangler to v4.172.1 ([#158](https://github.com/m1sk9/chime/issues/158)) ([d8863ae](https://github.com/m1sk9/chime/commit/d8863ae06ff3dea077d4b80e9e522fc83a7757de))
+* **deps:** update dependency wrangler to v4.173.1 ([#160](https://github.com/m1sk9/chime/issues/160)) ([89fa3ca](https://github.com/m1sk9/chime/commit/89fa3cafdfcb35040f9708633983f96f12124811))
+* **deps:** update rust crate anyhow to v1.0.105 ([#142](https://github.com/m1sk9/chime/issues/142)) ([43103b3](https://github.com/m1sk9/chime/commit/43103b3a8d97922f9b96b8ffb3dd923d1ab0fb92))
+* **deps:** update rust crate chrono to v0.4.46 ([#159](https://github.com/m1sk9/chime/issues/159)) ([78b20ec](https://github.com/m1sk9/chime/commit/78b20ec0faf65322c8402ade80f6d7160138843b))
+* **deps:** update rust crate serde to v1.0.230 ([#157](https://github.com/m1sk9/chime/issues/157)) ([0c0468d](https://github.com/m1sk9/chime/commit/0c0468d80b78f90dc3be1c200c7a588cf278bbf5))
+* **deps:** update rust crate serde_json to v1.0.156 ([#154](https://github.com/m1sk9/chime/issues/154)) ([745762b](https://github.com/m1sk9/chime/commit/745762b714d0b29790074c1fd8c799fe6c7084ad))
+* **deps:** update rust crate serde_json to v1.0.157 ([#155](https://github.com/m1sk9/chime/issues/155)) ([5ee0569](https://github.com/m1sk9/chime/commit/5ee0569d67e3138dc53efbcf23964289fd8fb9c5))
+* **deps:** update rust crate tokio to v1.54.2 ([#161](https://github.com/m1sk9/chime/issues/161)) ([9ad8138](https://github.com/m1sk9/chime/commit/9ad8138275a438be433bd04ddce6c4cd1bc0b6b8))
+* **deps:** update rust crate toml to v1.2.3 ([#147](https://github.com/m1sk9/chime/issues/147)) ([71dff05](https://github.com/m1sk9/chime/commit/71dff05696b991f395a183d87a2771781223674d))
+
 ## [0.8.5](https://github.com/m1sk9/chime/compare/chime-v0.8.4...chime-v0.8.5) (2026-11-21)
 
 
