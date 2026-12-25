@@ -1,4 +1,5 @@
 use std::collections::HashSet;
+use std::time::SystemTime;
 
 use chrono::{DateTime, Utc};
 use feed_rs::model::{Entry, FeedType, Link, Text};
@@ -163,7 +164,11 @@ fn normalize(e: Entry, typed: bool) -> Option<FeedEntry> {
     let entry = FeedEntry {
         id: e.id,
         link,
-        published: e.published.or(e.updated),
+        published: e
+            .published
+            .or(e.updated)
+            .and_then(|t| SystemTime::try_from(t.timestamp()).ok())
+            .map(DateTime::from),
         title,
         bodies,
     };
@@ -620,6 +625,20 @@ mod tests {
         );
         assert_eq!(entries[1].id, "0f1e2d3c4b5a6978");
         assert!(entries[2].body.is_none());
+    }
+
+    #[test]
+    fn dates_are_normalized_to_utc_with_their_subseconds() {
+        for (date, expected) in [
+            ("Sat, 26 Sep 2026 18:00:00 +0900", "2026-09-26T09:00:00Z"),
+            ("2026-09-26T18:00:00.298-05:00", "2026-09-26T23:00:00.298Z"),
+            ("1969-12-31T23:59:59.5Z", "1969-12-31T23:59:59.5Z"),
+        ] {
+            let entries = parse(&rss_item(&format!(
+                "<title>x</title><guid>g</guid><pubDate>{date}</pubDate>"
+            )));
+            assert_eq!(entries[0].published, Some(ts(expected)), "{date}");
+        }
     }
 
     #[test]
