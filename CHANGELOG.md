@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.8.7](https://github.com/m1sk9/chime/compare/chime-v0.8.6...chime-v0.8.7) (2026-12-26)
+
+
+### Miscellaneous
+
+* **deps:** update dependency bun to v1.5.0 ([#170](https://github.com/m1sk9/chime/issues/170)) ([c1e231c](https://github.com/m1sk9/chime/commit/c1e231c11bdefb8c85bde04d5c2ff1afeceaa460))
+* **deps:** update dependency wrangler to v4.174.0 ([#164](https://github.com/m1sk9/chime/issues/164)) ([95aaf5b](https://github.com/m1sk9/chime/commit/95aaf5b896da9f0d16574880acf78359bcacf85a))
+* **deps:** update dependency wrangler to v4.175.0 ([#167](https://github.com/m1sk9/chime/issues/167)) ([5279153](https://github.com/m1sk9/chime/commit/52791532d271a95ff67717b64bb897d3bc84d6dd))
+* **deps:** update dependency wrangler to v4.176.0 ([#169](https://github.com/m1sk9/chime/issues/169)) ([59fb210](https://github.com/m1sk9/chime/commit/59fb210e44e85b855f20e56b801df11f865d9435))
+* remove CODEOWNERS ([#168](https://github.com/m1sk9/chime/issues/168)) ([58664a9](https://github.com/m1sk9/chime/commit/58664a9c31c9f32b76e35f92907d4ed738d87706))
+
 ## [0.8.6](https://github.com/m1sk9/chime/compare/chime-v0.8.5...chime-v0.8.6) (2026-12-22)
 
 
