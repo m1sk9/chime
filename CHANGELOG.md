@@ -1,5 +1,23 @@
 # Changelog
 
+## [0.8.7](https://github.com/m1sk9/chime/compare/chime-v0.8.6...chime-v0.8.7) (2026-12-30)
+
+
+### Miscellaneous
+
+* **deps:** update dependency @biomejs/biome to v2.6.12 ([#175](https://github.com/m1sk9/chime/issues/175)) ([11ecaa6](https://github.com/m1sk9/chime/commit/11ecaa632b611c12206306f811cc750046107a0b))
+* **deps:** update dependency bun to v1.5.0 ([#170](https://github.com/m1sk9/chime/issues/170)) ([c1e231c](https://github.com/m1sk9/chime/commit/c1e231c11bdefb8c85bde04d5c2ff1afeceaa460))
+* **deps:** update dependency wrangler to v4.174.0 ([#164](https://github.com/m1sk9/chime/issues/164)) ([95aaf5b](https://github.com/m1sk9/chime/commit/95aaf5b896da9f0d16574880acf78359bcacf85a))
+* **deps:** update dependency wrangler to v4.175.0 ([#167](https://github.com/m1sk9/chime/issues/167)) ([5279153](https://github.com/m1sk9/chime/commit/52791532d271a95ff67717b64bb897d3bc84d6dd))
+* **deps:** update dependency wrangler to v4.176.0 ([#169](https://github.com/m1sk9/chime/issues/169)) ([59fb210](https://github.com/m1sk9/chime/commit/59fb210e44e85b855f20e56b801df11f865d9435))
+* **deps:** update dependency wrangler to v4.176.1 ([#172](https://github.com/m1sk9/chime/issues/172)) ([ca2ced1](https://github.com/m1sk9/chime/commit/ca2ced19615bf13941ef432e4a0ee084cbec6a64))
+* **deps:** update dependency wrangler to v4.176.2 ([#173](https://github.com/m1sk9/chime/issues/173)) ([fd8bdac](https://github.com/m1sk9/chime/commit/fd8bdac786517e80a9c1ba9e670a9b9e5ddb1326))
+* **deps:** update dependency wrangler to v4.177.0 ([#174](https://github.com/m1sk9/chime/issues/174)) ([97a9b84](https://github.com/m1sk9/chime/commit/97a9b84056268d9b99c3d0ced2c5bd27bf719b68))
+* **deps:** update rust crate thiserror to v2.0.22 ([#176](https://github.com/m1sk9/chime/issues/176)) ([ed0cba5](https://github.com/m1sk9/chime/commit/ed0cba5cdeac6ad27275d6b48e352f5f434c81b4))
+* **deps:** update rust crate thiserror to v2.0.24 ([#177](https://github.com/m1sk9/chime/issues/177)) ([5ede443](https://github.com/m1sk9/chime/commit/5ede4439529a1d72047cd4ae2f9eec37d2c51645))
+* **deps:** update rust crate tokio to v1.55.0 ([#171](https://github.com/m1sk9/chime/issues/171)) ([aa6b039](https://github.com/m1sk9/chime/commit/aa6b0393d97f81e2becd51b5de8b7dab2a59a0a0))
+* remove CODEOWNERS ([#168](https://github.com/m1sk9/chime/issues/168)) ([58664a9](https://github.com/m1sk9/chime/commit/58664a9c31c9f32b76e35f92907d4ed738d87706))
+
 ## [0.8.6](https://github.com/m1sk9/chime/compare/chime-v0.8.5...chime-v0.8.6) (2026-12-22)
 
 
